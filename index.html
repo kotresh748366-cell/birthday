@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+
+<html lang="en"> <head>     <meta charset="UTF-8">     <meta name="viewport" content="width=device-width, initial-scale=1.0">     <title>For Kaveri ❤️</title>     <link rel="stylesheet" href="css/style.css"> </head> <body>
+
+<div class="stars"></div>
+<div class="particles" id="particles"></div>
+
+<!-- SCENE 1 -->
+<section id="welcome" class="scene active">
+    <main class="welcome-container">
+        <p class="small-text">A LITTLE SOMETHING FOR YOU</p>
+        <h1 class="main-title">Hey, <span>Kaveri</span> ❤️</h1>
+        <p class="subtitle">Someone has created something special for you.</p>
+        <div class="divider"></div>
+        <p class="message">
+            Some friendships are too special<br>
+            to be explained in words.
+        </p>
+        <button id="enterBtn">ENTER MY LITTLE UNIVERSE ✨</button>
+        <p class="signature">Made with love by Kotresh</p>
+    </main>
+</section>
+
+<!-- SCENE 3: MAGICAL GARDEN -->
+<section id="garden" class="scene">
+    <h1 class="universe-title">A Garden of Wishes 🌸</h1>
+    <p class="universe-subtitle">Every flower holds a little wish for you.</p>
+
+    <div class="flower-garden">
+        <div class="flower" data-wish="May your life always be filled with happiness. ❤️">
+            🌷
+        </div>
+
+        <div class="flower" data-wish="May all your beautiful dreams come true. ✨">
+            🌸
+        </div>
+
+        <div class="flower" data-wish="Never stop smiling. Your smile is special. 💗">
+            🌺
+        </div>
+
+        <div class="flower" data-wish="You deserve all the happiness in this universe. 💜">
+            🌻
+        </div>
+
+        <div class="flower" data-wish="May every new day bring you something wonderful. 🌟">
+            🌹
+        </div>
+    </div>
+
+    <div class="wish-box" id="wishBox">
+        Tap a flower to reveal your wish.
+    </div>
+
+    <button id="gardenContinue">NEXT SURPRISE ✨</button>
+</section>
+<!-- SCENE 4: SHOOTING STAR WISHES -->
+<section id="shootingStars" class="scene">
+    <h1 class="universe-title">Wishes Among the Stars ⭐</h1>
+
+    <p class="universe-subtitle">
+        Every star has a little wish waiting for you.
+    </p>
+
+    <div class="star-container">
+        <div class="wish-star" data-wish="May happiness follow you wherever life takes you. ❤️">✦</div>
+
+        <div class="wish-star" data-wish="May your dreams reach beyond the stars. ✨">✦</div>
+
+        <div class="wish-star" data-wish="You deserve beautiful moments, today and always. 💗">✦</div>
+
+        <div class="wish-star" data-wish="Never forget how special you are. 💜">✦</div>
+
+        <div class="wish-star" data-wish="May your future be brighter than the entire galaxy. 🌌">✦</div>
+    </div>
+
+    <div id="starWish">
+        Touch a shooting star to discover your wish.
+    </div>
+
+    <button id="starContinue">DISCOVER MORE ✨</button>
+</section>
+<!-- SCENE 5: FRIENDSHIP STORY -->
+<section id="friendship" class="scene">
+
+    <h1 class="universe-title">Our Little Story ❤️</h1>
+
+    <p class="universe-subtitle">
+        Some stories are written without words.
+    </p>
+
+    <div class="story-container">
+
+        <div class="story-card">
+            <span class="story-icon">✨</span>
+            <h2>A Special Beginning</h2>
+            <p>Every beautiful connection has a beginning. Some become more special than we ever expected.</p>
+        </div>
+
+        <div class="story-card">
+            <span class="story-icon">🌸</span>
+            <h2>Little Moments</h2>
+            <p>It's the little things, unexpected laughs, and simple moments that make a friendship unforgettable.</p>
+        </div>
+
+        <div class="story-card">
+            <span class="story-icon">💜</span>
+            <h2>Beyond Words</h2>
+            <p>Not every special bond needs an explanation. Some connections are simply felt.</p>
+        </div>
+
+        <div class="story-card">
+            <span class="story-icon">🌟</span>
+            <h2>Still Special</h2>
+            <p>Whatever the future brings, some people will always have a special place in our story.</p>
+        </div>
+
+    </div>
+
+    <p class="story-ending">
+        "A very special friendship that's difficult to explain."
+    </p>
+
+    <button id="storyContinue">LET'S SEE OUR MEMORIES 📸</button>
+
+</section>
+<!-- SCENE 6: PHOTO GALLERY -->
+<section id="gallery" class="scene">
+
+    <h1 class="universe-title">Our Beautiful Memories 📸</h1>
+
+    <p class="universe-subtitle">
+        Every picture holds a little piece of a memory.
+    </p>
+
+    <div class="floating-slideshow" id="floatingSlideshow">
+        <button class="slide-arrow prev-slide" id="prevPhoto" aria-label="Previous photo">❮</button>
+
+        <div class="floating-photo-frame">
+            <div class="floating-photo-glow"></div>
+            <img id="slideshowImage" src="assets/images/photo1.jpg" alt="A special memory of Kotresh and Kaveri">
+            <div class="slide-number" id="slideNumber">1 / 16</div>
+        </div>
+
+        <button class="slide-arrow next-slide" id="nextPhoto" aria-label="Next photo">❯</button>
+    </div>
+
+    <p class="slideshow-caption" id="slideshowCaption">A moment to remember ❤️</p>
+    <div class="slideshow-dots" id="slideshowDots" aria-label="Choose a memory"></div>
+
+    <button id="galleryContinue">OPEN THE MEMORY JAR 🫙</button>
+
+</section>
+
+<!-- SCENE 7: MEMORY JAR -->
+<section id="memoryJar" class="scene">
+
+    <h1 class="universe-title">A Jar Full of Feelings 🫙</h1>
+
+    <p class="universe-subtitle">
+        A few little things I want you to know.
+    </p>
+
+    <div class="jar-container">
+        <div class="jar-lid"></div>
+
+        <div class="jar">
+            <div class="jar-glow"></div>
+
+            <button class="memory-note" data-message="Kaveri, you are genuinely one of a kind. Never forget that. ❤️">01</button>
+
+            <button class="memory-note" data-message="Some moments become memories without us even realizing it. ✨">02</button>
+
+            <button class="memory-note" data-message="Thank you for being such a special part of my story. 💜">03</button>
+
+            <button class="memory-note" data-message="I hope life gives you a million reasons to smile. 🌸">04</button>
+
+            <button class="memory-note" data-message="No matter how difficult it is to explain, our friendship will always be special. ❤️">05</button>
+
+            <button class="memory-note" data-message="Keep shining, keep smiling, and always be yourself. 🌟">06</button>
+
+        </div>
+    </div>
+
+    <div id="memoryMessage">
+        Pick a little note from the jar.
+    </div>
+
+    <button id="jarContinue">WHY YOU ARE SPECIAL 💗</button>
+
+</section>  
+
+
+<!-- SCENE 8: REASONS -->
+<section id="reasons" class="scene">
+    <h1 class="universe-title">Why You're Special ❤️</h1>
+    <p class="universe-subtitle">A few reasons, out of countless others.</p>
+    <div class="reason-heart" id="reasonHeart" role="button" tabindex="0" aria-label="Reveal a reason">❤️</div>
+    <div id="reasonMessage">Tap the heart to discover a reason.</div>
+    <button id="reasonNext">REVEAL ANOTHER ❤️</button>
+    <button id="reasonContinue">A MESSAGE FOR YOU 🎧</button>
+</section>
+
+<!-- SCENE 9: VOICE MESSAGE -->
+<section id="voiceMessage" class="scene">
+    <h1 class="universe-title">A Little Message 🎧</h1>
+    <p class="universe-subtitle">Some feelings deserve to be heard.</p>
+    <div class="voice-card">
+        <div class="music-symbol">🎵</div>
+        <h2>From Kotresh to Kaveri</h2>
+        <p>Happy Birthday, Kaveri! I hope your day is filled with happiness, laughter and beautiful memories. Always keep smiling. You deserve the best things in life.</p>
+        <button id="playVoice">▶ PLAY MESSAGE</button>
+        <button id="stopVoice">■ STOP MESSAGE</button>
+        <p class="voice-hint" id="voiceHint">Your browser will read this message aloud.</p>
+    </div>
+    <button id="voiceContinue">LET'S CELEBRATE 🎂</button>
+</section>
+
+<!-- SCENE 10: BIRTHDAY CAKE -->
+<section id="birthdayCake" class="scene">
+    <h1 class="universe-title">Happy Birthday Kaveri! 🎂</h1>
+    <p class="universe-subtitle">Close your eyes, make a wish and blow the candles.</p>
+    <div class="birthday-cake">
+        <div class="number-candles">
+            <div class="number-candle">2<span class="number-flame" id="flameTwo">🔥</span></div>
+            <div class="number-candle">0<span class="number-flame" id="flameZero">🔥</span></div>
+        </div>
+        <div class="cake-layer cake-top"></div>
+        <div class="cake-layer cake-middle"></div>              
+        <div class="cake-layer cake-bottom"></div>
+    </div>
+    <button id="blowCandles">BLOW THE CANDLES ✨</button>
+    <h2 id="cakeWish"></h2>
+    <button id="cakeContinue">OPEN YOUR GIFT 🎁</button>
+</section>
+
+<!-- SCENE 11: SURPRISE GIFT -->
+<section id="surpriseGift" class="scene">
+    <h1 class="universe-title">A Little Surprise 🎁</h1>
+    <p class="universe-subtitle">Something special is waiting for you.</p>
+    <div id="giftBox" class="gift-box" role="button" tabindex="0" aria-label="Open the gift">🎁</div>
+    <h2 id="giftMessage">Tap the gift to open it!</h2>
+    <button id="giftContinue">A MESSAGE FROM THE FUTURE ⏳</button>
+</section>
+
+<!-- SCENE 12: TIME CAPSULE -->
+<section id="timeCapsule" class="scene">
+    <h1 class="universe-title">A Letter to Future Kaveri ⏳</h1>
+    <p class="universe-subtitle">A little message for the years ahead.</p>
+    <div class="time-capsule">💌</div>
+    <div class="capsule-letter">
+        <h2>Dear Future Kaveri,</h2>
+        <p>I hope you're still smiling. I hope you're achieving your dreams. I hope life is treating you beautifully.</p>
+        <p>No matter how much time passes, never forget the beautiful memories you've created along the way.</p>
+        <h3>Keep shining! ❤️</h3>
+        <p>From Kotresh</p>
+    </div>
+    <button id="capsuleContinue">ONE LAST THING 💗</button>
+</section>
+
+<!-- SCENE 13: FINAL LETTER -->
+<section id="finalLetter" class="scene">
+    <h1 class="universe-title">One Last Message ❤️</h1>
+    <div class="final-letter-card">
+        <h2>Dear Kaveri,</h2>
+        <p>Happy Birthday! ❤️</p>
+        <p>I don't know how to explain how special this friendship is.</p>
+        <p>Some people become beautiful memories, some moments become unforgettable, and some friendships become impossible to describe in words.</p>
+        <p>Thank you for being a part of my life.</p>
+        <p>I wish you endless happiness, success, laughter and beautiful memories.</p>
+        <p>Never stop smiling. Never stop dreaming. Always be yourself.</p>
+        <h2>Happy Birthday Kaveri! 🎂</h2>
+        <h3>With love,</h3>
+        <h2>Kotresh ❤️</h2>
+    </div>
+    <p class="final-universe">A little universe, created just for you. 🌌</p>
+    <button id="restartJourney">RELIVE THE MAGIC ↻</button>
+</section>
+
+<script src="js/script.js"></script>
+
+</body> </html>
